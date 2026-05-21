@@ -1,0 +1,5 @@
+define iyo = Character("[iyo.name]")
+define pov = Character ("[povname]")
+define f1 = Character ("Cali")
+define f2 = Character ("Ian")
+define f3 = Character ("Okal")
