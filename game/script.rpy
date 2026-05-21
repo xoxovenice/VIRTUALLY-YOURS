@@ -9,19 +9,23 @@
     "But he's been physically harmless."
     "Mentally? The answer's pretty obvious, right?"
     "I've never ''properly'' met him, in fact, I barely talked to him."
-    "Even then, my last conversation with him was about... Maybe the last  year of highschool?"
+    "Even then, my last conversation with him was about... Maybe the last year of highschool?"
     with fade
-    $ povname = renpy.input ("What is your name?", length=32)
+    "It was in class, I was zoned out and lunch almost nearby. Class was boring aside from the two idiots talking to eachother."
+    "However, my eyes were focused on my school ID, looking at the name below my portrait."
+    $ povname = renpy.input ("What does the ID name say?", length=32)
     $ povname = povname.strip()
     $ povname = povname.title()
+    "My name is-"
 
     f3 "[povname]? You good?"
+    with vpunch
     pov "Huh? Oh, yeah, just zoned out is all. Was thinking of the future."
     f2 "Really? I didn't know they do that."
     f1 "That's because you don't know anything, dumbass."
     f2 "WOI! Watch your language!"
     "Those two are fighting again... Not really fighting but Cali always seems to get Ian ''provoked'' even if they aren't actually angry with eachother."
-    "Okal grinned, staring at her brother and the friend they're ''arguing with''. she leaned closer, voice as low as a whisper:"
+    "Okal grinned, staring at her brother and the friend they're ''arguing with''. She leaned closer, voice as low as a whisper:"
     f3 "Lovebirds, amirite?"
     "Ian immediately heard, he always did when it came to his sister teasing them."
     f2 "Waitwaitwaitwaitwait- Hollup- That's not true!"
@@ -31,4 +35,3 @@
     pov "... Wait, isn't it already lunch? Why are we still in the classroom?"
     f1 "Oh yeah! You're right! I'm hungry, let's go!"
     "She pushed Ian out of the classroom , who ended up just letting her. Okal looked back at me who joined the other two after I nodded."
-    

@@ -18,6 +18,7 @@ init python:
             self.sanity = 100
             self.drugged = 0
             self.bonding = 0
+            self.insecure = 0
 
             self.pov = {
                 "meek": 0,
