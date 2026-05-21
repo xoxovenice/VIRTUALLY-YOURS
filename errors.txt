@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/variables.rpy", line 37: expected an indented block
-    moerinn = IyoState()
-    ^
+File "game/variables.rpy", line 36: expected an indented block
+        self.pop = 50
+         ^
 
 Ren'Py Version: Ren'Py 8.1.0.23051307
-Thu May 21 18:10:47 2026
+Thu May 21 18:17:13 2026

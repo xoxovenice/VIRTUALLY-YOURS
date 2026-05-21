@@ -33,6 +33,7 @@ init python:
     
     class WorldState:
         def __init__ (self):
+            self.pop = 50
 
     iyo = IyoState()
     player = PlayerState()

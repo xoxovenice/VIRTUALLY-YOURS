@@ -17,9 +17,9 @@
     $ povname = povname.strip()
     $ povname = povname.title()
     "My name is-"
-
-    f3 "[povname]? You good?"
+    
     with vpunch
+    f3 "[povname]? You good?"
     pov "Huh? Oh, yeah, just zoned out is all. Was thinking of the future."
     f2 "Really? I didn't know they do that."
     f1 "That's because you don't know anything, dumbass."
