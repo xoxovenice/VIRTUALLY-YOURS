@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/variables.rpy", line 37: expected an indented block
+    moerinn = IyoState()
+    ^
+
+Ren'Py Version: Ren'Py 8.1.0.23051307
+Thu May 21 18:10:47 2026

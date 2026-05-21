@@ -34,6 +34,6 @@ init python:
     class WorldState:
         def __init__ (self):
 
-    moerinn = IyoState()
+    iyo = IyoState()
     player = PlayerState()
     world = WorldState()
