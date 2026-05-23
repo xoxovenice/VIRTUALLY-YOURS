@@ -6,8 +6,7 @@ init python:
             self.name = "???"
 
             self.heart = 0
-            self.anger = 0
-            self.hate = 0
+            self.upset = 0
             self.stalking = False
             self.caught = False
 

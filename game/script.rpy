@@ -105,3 +105,41 @@
         
 label iyofirstmeet:
     "I left the classroom, heading to the cafeteria where the three usually were."
+    "A ruckus nearby stopped me from walking."
+    "Well, if it's a fight, I think it'd be fun to listen to-"
+    w1 "You kidding!?" with vpunch
+    w1 "It's been two weeks and you still don't have any money!?"
+    iyo "I said I'm sorry-!"
+    w2 "You'll be real sorry when I shove my foot up your ass!"
+    w1 "Woah woah, too far man."
+    w2 "Sorry man."
+    w1 "All good."
+    w1 "Yeah, I'll make you real sorry when I shove my foot up your ass!"
+    iyo "That's exactly what the other guy said!"
+    w3 "You talking back, bro?"
+    "Where'd that guy even come from???"
+    iyo "No, I'm sorry..."
+    w1 "Dude you're late again!"
+    w3 "No I'm not, you guys said during lunch?"
+    w2 "Lunch started 2 minutes ago!"
+    w3 "That's only two minutes late!"
+    w1 "Yeah but we gotta find this guy-"
+    "The first bully points at the victim, who just smiled and waved."
+    w1 "Which usually takes like an extra 5 minutes!"
+    iyo "It takes 4.5 minutes actually, our classrooms are that walking distance."
+    w1 "Thanks, Theodore."
+    $ iyo.name = "Theodore"
+    iyo "Happy to help."
+    w2 "Dude, look! Even he's much more cooperative!"
+    w3 "What, like I'm not???"
+    w1 "You ARE, you're just always late!"
+    "Okay, these guys seem pretty distracted. I should probably help the victim."
+    "Should I help him or...?"
+    menu:
+        "Help him out":
+            $ iyo.heart += 80
+            "I have a feeling this might change my life."
+            "I looked at him and luckily, he noticed. Blinking at me before I whisper-yelled at him:"
+            pov "Pssst! Hey!"
+            "I moved slowly towards him, lending my hand out which he took eagerly."
+            "His grip is so strong!? Why doesn't he fight back then!?" with vpunch
