@@ -19,14 +19,16 @@ init python:
             self.drugged = 0
             self.bonding = 0
             self.insecure = 0
+            self.lunch = None
 
             self.pov = {
                 "meek": 0,
-                "happy": 0,
+                "pos": 0,
                 "blunt": 0,
                 "rude": 0,
                 "quiet": 0,
-                "loud": 0
+                "loud": 0,
+                "srs": 0
             }
 
             self.give_name = False

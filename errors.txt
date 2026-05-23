@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/variables.rpy", line 36: expected an indented block
-        self.pop = 50
-         ^
+File "game/variables.rpy", line 31: invalid syntax
+                    "srs": 0
+                     ^
 
 Ren'Py Version: Ren'Py 8.1.0.23051307
-Thu May 21 18:17:13 2026
+Sat May 23 13:42:35 2026
